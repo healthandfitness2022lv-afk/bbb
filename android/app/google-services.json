@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "638551343847",
+    "project_id": "invbunker",
+    "storage_bucket": "invbunker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:638551343847:android:7611e70497f33cfeb31842",
+        "android_client_info": {
+          "package_name": "cl.bbb.checklist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPi_3d0Kj978B0k1egLZvhC1IsiuNdV6U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:638551343847:android:d0a908cdc1498810b31842",
+        "android_client_info": {
+          "package_name": "com.example.aaa"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPi_3d0Kj978B0k1egLZvhC1IsiuNdV6U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

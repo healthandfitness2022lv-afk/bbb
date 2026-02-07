@@ -1,0 +1,53 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "invbunker",
+          "appId": "1:638551343847:android:d0a908cdc1498810b31842",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "invbunker",
+          "configurations": {
+            "android": "1:638551343847:android:d0a908cdc1498810b31842",
+            "ios": "1:638551343847:ios:d43d7f27a59f36f9b31842",
+            "macos": "1:638551343847:ios:d43d7f27a59f36f9b31842",
+            "web": "1:638551343847:web:3cc3875c9b41d752b31842",
+            "windows": "1:638551343847:web:870ab69cbb70d8b7b31842"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "site": "checklistbesalco",
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}
